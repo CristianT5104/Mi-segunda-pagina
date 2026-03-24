@@ -1,4 +1,4 @@
-let appData = JSON.parse(localStorage.getItem('tradingAppData')) || {
+let appData = JSON.parse(localStorage.getItem('tradingAppData_Mi Segunda Pagina')) || {
     activeProfileId: 'default',
     profiles: { 'default': { name: 'Cuenta Principal', size: 50000, trades: {} } }
 };
@@ -223,7 +223,7 @@ function guardarCambios() {
     }
 }
 
-function save() { localStorage.setItem('tradingAppData', JSON.stringify(appData)); }
+function save() { localStorage.setItem('tradingAppData_Mi Segunda Pagina', JSON.stringify(appData)); }
 function switchProfile(id) { appData.activeProfileId = id; save(); loadActiveProfile(); }
 function refreshProfileList() {
     const s = document.getElementById('profile-select'); s.innerHTML = '';
